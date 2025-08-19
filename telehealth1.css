@@ -1,0 +1,17 @@
+body{
+  margin-bottom: 5000px;
+}
+.telehealth-logo{
+  padding: 10px;
+}
+
+.telehealth-header{
+  /* margin-top: 50px; */
+  text-align: center;
+}
+.telehealth-hero-image{
+  background-image: url(images/telehealth-image2.png);
+  height: 500px;
+  background-repeat: no-repeat;
+  align-items: center;
+}
